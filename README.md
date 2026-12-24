@@ -49,4 +49,4 @@ configuration into documentation, tickets, or commits.
 
 ## License
 
-MIT
+No license file is currently provided. Licensing remains to be determined.
